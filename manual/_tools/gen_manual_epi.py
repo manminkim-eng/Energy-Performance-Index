@@ -136,7 +136,8 @@ S.append(f"""<section class="ch" id="ch3"><h2><span class="n">03</span>탭별 �
 ], ['부문', '주요 항목', '부문 만점'])}
 <div class="note"><b>약식 배점 = 참고 점수</b>항목 배지의 점수는 약식 체크리스트 고유 배점(MANMIN 참고 모델)입니다. 부문 합은 만점(40/15/15/30)에서 잘리며 총점은 100점 만점입니다. 제출 서식의 법정 평점은 3-4~3-6의 정식 산정으로 구합니다. 기숙사·오피스텔은 정식 산정에서 비주거 기본배점을 씁니다(제23조④).</div>
 <h3 id="s3-3">3-3. EPI 총점 패널</h3>
-<style>@media print{{.pair.pr2{{grid-template-columns:1fr 1fr}}}}</style>
+<style>@media print{{.pair.pr2{{grid-template-columns:1fr 1fr}}}}
+@media print{{#fig-s04_items .frame{{width:fit-content;max-width:100%}}#fig-s04_items img{{max-height:165mm;width:auto}}}} /* 한 쪽보다 긴 표 · 그림이 제목과 떨어져 빈 쪽이 생기는 것 방지 */</style>
 <div class="pair pr2">
 {fig('s05_score', 'EPI 총점 패널(예제 67점)', ['EPI 총점 / 100점 · 목표점', '판정 — 목표점 + 의무항목 충족 여부', '부문별 점수 / 만점', '의무 항목 현황 — 충족 ✔ / 미충족 !'], narrow=True)}
 {fig('s17_mand_miss', '점수는 넘었지만 의무 1건 미충족(69점)', ['총점 69점 — 목표 65점 이상', '판정 「점수 달성 · 의무 1건 미충족」', '미충족 의무항목(건축 7번 미체크)'], narrow=True)}
